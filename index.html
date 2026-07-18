@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- navBar -->
+    <div class="">
+        <!-- upNavBar -->
+        <div class="bg-black hidden md:block">
+            <div class="flex justify-between items-center py-1 text-white w-9/12 mx-auto lg:text-base text-[13px] ">
+                <!-- leftSide -->
+                <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-1">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>Uttara,Dhaka</p>
+                    </div>
+                    <p class="border-l border-1 h-5 border-white/60"></p>
+                    <div class="flex items-center gap-1">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>01745627931</p>
+                    </div>
+                </div>
+                <!-- rightSide -->
+                <div class="flex items-center gap-3">
+                    <div class="flex items-center gap-1">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <p class="hidden lg:block">Facebook</p>
+                    </div>
+                    <p class="border-l border-1 h-5 border-white/60"></p>
+                    <div class="flex items-center gap-1">
+                        <i class="fa-brands fa-instagram"></i>
+                        <p class="hidden lg:block">Instragram</p>
+                    </div>
+                    <p class="border-l border-1 h-5 border-white/60"></p>
+                    <div class="flex items-center gap-1">
+                        <i class="fa-brands fa-youtube"></i>
+                        <p class="hidden lg:block">Youtube</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- mainNAvBar -->
+        <div class="bg-gray-200">
+            <div class="flex justify-between items-center w-9/12 mx-auto py-3">
+                <div class="">
+                    <div class="hidden lg:block">
+                        <div class="flex items-center gap-6 text-lg font-semibold">
+                            <p class="hover:text-blue-500">Home</p>
+                            <p class="hover:text-blue-500">Shop</p>
+                            <p class="hover:text-blue-500">About</p>
+                            <p class="hover:text-blue-500">Contact</p>
+                        </div>
+                    </div>
+                    <div class="lg:hidden relative z-30">
+                        <div class="flex items-center gap-1 z-10 group ">
+                            <i class="fa-solid fa-bars z-10"></i>
+                            <img class="md:w-25 w-18 z-10" src="/asset/logo.png" alt="">
+                            <div
+                                class="absolute -top-60 left-0 min-h-40 w-35 bg-gray-300 py-5 z-20 hover:bg-red-600 group-hover:top-9">
+                                <p
+                                    class="hover:bg-gray-400/30 px-3 py-1 text-red-500 hover:text-blue-500 relative z-20">
+                                    Home</p>
+                                <p
+                                    class="hover:bg-gray-400/30 px-3 py-1 text-red-500 hover:text-blue-500 relative z-20">
+                                    Shop</p>
+                                <p
+                                    class="hover:bg-gray-400/30 px-3 py-1 text-red-500 hover:text-blue-500 relative z-20">
+                                    About</p>
+                                <p
+                                    class="hover:bg-gray-400/30 px-3 py-1 text-red-500 hover:text-blue-500 relative z-20">
+                                    Contact</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="">
+                    <div class="hidden lg:block">
+                        <img class="w-35" src="/asset/logo.png" alt="">
+                    </div>
+                    <div class="md:block hidden">
+                        <div class="flex items-center gap-3 text-[17px] lg:hidden ">
+                            <p class="hover:text-blue-500">Home</p>
+                            <p class="hover:text-blue-500">Shop</p>
+                            <p class="hover:text-blue-500">About</p>
+                            <p class="hover:text-blue-500">Contact</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="flex items-center md:gap-6 gap-2 lg:text-lg font-semibold text-[12px] md:text-base">
+                    <div class="flex items-center gap-1">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <p class="hover:text-red-500 md:hidden lg:block ">Cart</p>
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <i class="fa-solid fa-user"></i>
+                        <p class="hover:text-red-500 hidden lg:block">Profile</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- hero -->
+    <div class=" bg-gray-100 relative z-10  ">
+        <div
+            class="flex flex-col md:flex-row justify-between md:items-center w-9/12 mx-auto lg:pt-20 lg:pb-10 md:py-10 py-5">
+            <div class="flex flex-col items-start gap-2">
+                <h4 class="lg:text-lg text-base font-semibold text-gray-400/85">we are limited</h4>
+                <h3 class="lg:text-7xl text-2xl  font-bold lg:max-w-xl max-w-[230px] -mt-3">Go With Us, Go <span
+                        class="text-red-500">Limitless</span>
+                </h3>
+                <p class="lg:max-w-sm max-w-[252px] text-justify lg:text-base text-[10px] ">Lorem ipsum dolor sit amet
+                    consectetur adipisicing elit. Fugit
+                    reprehenderit Fugit reprehenderit Fugit reprehenderit
+                    inventore maxime unde.</p>
+                <button
+                    class="text-red-500 border border-2 border-red-500 lg:text-xl text-sm lg:px-5 px-3 py-1 rounded-lg md:mt-4 mt-1 mb-6 md:mb-0">Explore</button>
+            </div>
+            <div class="">
+                <img class="rounded-xl lg:w-190 w-80" src="./asset/group.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- ourPatner -->
+    <div class="w-9/12 mx-auto mt-10">
+        <div class="text-center">
+            <h4 class="lg:text-lg text-base font-semibold text-gray-400/85">Trust with us</h4>
+            <h3 class="md:text-5xl text-2xl font-bold -mt-1">Our Patner</h3>
+            <p class="text-gray-400/80 md:text-base text-[12px]">Lorem ipsum dolor sit amet consectetur adipisicing
+                elit.</p>
+        </div>
+        <div class="">
+            <div class="flex flex-wrap items-center justify-center gap-5 lg:w-11/12 mx-auto overflow-hidden mt-5 ">
+                <img class="lg:w-50 md:w-30 w-15" src="./asset/logo.png" alt="">
+                <img class="lg:w-50 md:w-30 w-15" src="./asset/logo.png" alt="">
+                <img class="lg:w-50 md:w-30 w-15" src="./asset/logo.png" alt="">
+                <img class="lg:w-50 md:w-30 w-15" src="./asset/logo.png" alt="">
+                <img class="lg:w-50 md:w-30 w-15" src="./asset/logo.png" alt="">
+                <img class="lg:w-50 md:w-30 w-15" src="./asset/logo.png" alt="">
+                <img class="lg:w-50 md:w-30 w-15" src="./asset/logo.png" alt="">
+            </div>
+        </div>
+    </div>
+    <div class="mt-10 w-9/12 mx-auto">
+        <div class="">
+            <div class="text-center">
+                <h4 class="lg:text-lg text-base font-semibold text-gray-400/85">Top Quality</h4>
+                <h3 class="md:text-5xl text-2xl font-bold -mt-1">OUR Services</h3>
+                <p class="text-gray-400/80 md:text-base text-[12px]">Lorem ipsum dolor sit amet consectetur adipisicing
+                    elit.</p>
+            </div>
+        </div>
+        <div class="mt-8">
+            <div class="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-5">
+                <div class="border border-gray-200 rounded-2xl px-2 py-2 max-w-100 ">
+                    <div class="">
+                        <img class="w-100 rounded-xl" src="./asset/group.jpg" alt="">
+                    </div>
+                    <div class="flex flex-col items-start mt-5 px-5">
+                        <h5 class="text-sm px-2 py-1 rounded-full bg-red-500 text-white border ">Web Developmet</h5>
+                        <h2 class=" lg:text-4xl text-3xl font-semibold text-blue-500">Customize Website</h2>
+
+                        <p class="text-sm  mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                            debitis?sit amet consecetur adipisicing elit. ,
+                            debitis?</p>
+                        <button class="min-w-full border mt-3 py-2 rounded-xl bg-red-500 text-white text-xl hover:bg-blue-500">Read More</button>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-2xl px-2 py-2 max-w-100 ">
+                    <div class="">
+                        <img class="w-100 rounded-xl" src="./asset/group.jpg" alt="">
+                    </div>
+                    <div class="flex flex-col items-start mt-5 px-5">
+                        <h5 class="text-sm px-2 py-1 rounded-full bg-red-500 text-white border ">Web Developmet</h5>
+                        <h2 class=" lg:text-4xl text-3xl font-semibold text-blue-500">Customize Website</h2>
+
+                        <p class="text-sm  mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                            debitis?sit amet consecetur adipisicing elit. ,
+                            debitis?</p>
+                        <button class="min-w-full border mt-3 py-2 rounded-xl bg-red-500 text-white text-xl hover:bg-blue-500">Read More</button>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-2xl px-2 py-2 max-w-100 ">
+                    <div class="">
+                        <img class="w-100 rounded-xl" src="./asset/group.jpg" alt="">
+                    </div>
+                    <div class="flex flex-col items-start mt-5 px-5">
+                        <h5 class="text-sm px-2 py-1 rounded-full bg-red-500 text-white border ">Web Developmet</h5>
+                        <h2 class=" lg:text-4xl text-3xl font-semibold text-blue-500">Customize Website</h2>
+
+                        <p class="text-sm  mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                            debitis?sit amet consecetur adipisicing elit. ,
+                            debitis?</p>
+                        <button class="min-w-full border mt-3 py-2 rounded-xl bg-red-500 text-white text-xl hover:bg-blue-500">Read More</button>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-2xl px-2 py-2 max-w-100 ">
+                    <div class="">
+                        <img class="w-100 rounded-xl" src="./asset/group.jpg" alt="">
+                    </div>
+                    <div class="flex flex-col items-start mt-5 px-5">
+                        <h5 class="text-sm px-2 py-1 rounded-full bg-red-500 text-white border ">Web Developmet</h5>
+                        <h2 class=" lg:text-4xl text-3xl font-semibold text-blue-500">Customize Website</h2>
+
+                        <p class="text-sm  mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+                            debitis?sit amet consecetur adipisicing elit. ,
+                            debitis?</p>
+                        <button class="min-w-full border mt-3 py-2 rounded-xl bg-red-500 text-white text-xl hover:bg-blue-500">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
